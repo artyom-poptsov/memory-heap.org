@@ -21,10 +21,14 @@ author of this website.
    - I'm a vegetarian since 2007 and a vegan since 2010.
 
 * GPG
-GPG key fingerprint: [[http://pgp.mit.edu:11371/pks/lookup?op=get&search=0xE9C5A2D90898A02F][D0C2 EAC1 3310 822D 98DE B57C E9C5 A2D9 0898 A02F]]
+New GPG key fingerprint: [[https://keys.openpgp.org/search?q=025F748B9567149503FC74D9D0BD44C0F7BFDA83][025F 748B 9567 1495 03FC  74D9 D0BD 44C0 F7BF DA83]]
+
+Old GPG key fingerprint: [[http://pgp.mit.edu:11371/pks/lookup?op=get&search=0xE9C5A2D90898A02F][D0C2 EAC1 3310 822D 98DE B57C E9C5 A2D9 0898 A02F]]
+
+See also my [[./gpg.html][GPG page]].
 
 * Contacts
-   - e-mail: =(string-join (reverse '("gmail.com" "@" "artyom" "." "poptsov")))=
+   - e-mail: =(string-join (reverse '("gmail.com" "@" "artyom" "." "poptsov")) "")=
    - Matrix: =@a_v_p:matrix.org=
    - GitHub: https://github.com/artyom-poptsov
    - GitLab: https://gitlab.com/a_v_p

@@ -1,0 +1,36 @@
+#+TITLE: memory heap / gpg
+#+HTML_LINK_HOME:
+#+HTML_LINK_UP:
+#+OPTIONS: html-style:nil
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="./static/css/s.css" />
+#+OPTIONS: toc:nil
+
+[[./gpg-avp-public-key-D0BD44C0F7BFDA83.txt][New key]] ([[./gpg-avp-transition-to-D0BD44C0F7BFDA83.txt.asc][transition statement]]):
+#+begin_example
+pub   ed25519 2026-07-06 [SC] [expires: 2030-07-05]
+      025F748B9567149503FC74D9D0BD44C0F7BFDA83
+uid           [ultimate] Artyom V. Poptsov <poptsov.artyom@gmail.com>
+uid           [ultimate] Artyom V. Poptsov (Base) <poptsovav@basealt.ru>
+uid           [ultimate] Artyom V. Poptsov (ALT) <avp@altlinux.org>
+sub   cv25519 2026-07-06 [E] [expires: 2030-07-05]
+sub   ed25519 2026-07-06 [S] [expires: 2030-07-05]
+#+end_example
+
+[[./gpg-avp-public-key-E9C5A2D90898A02F.txt][Old key]]:
+#+begin_example
+pub   rsa2048 2014-08-31 [SC]
+      D0C2EAC13310822D98DEB57CE9C5A2D90898A02F
+uid           [ultimate] Artyom V. Poptsov <poptsov.artyom@gmail.com>
+uid           [ultimate] Artyom V. Poptsov (NNTC) <avp@nntc.nnov.ru>
+uid           [ultimate] Artyom V. Poptsov (AZ Company Group LLC corporate email) <a@gkaz.ru>
+uid           [ultimate] Artyom V. Poptsov (ALT) <avp@altlinux.org>
+uid           [ultimate] Artyom V. Poptsov (Base) <poptsovav@basealt.ru>
+sub   rsa2048 2014-08-31 [E]
+sub   rsa4096 2023-09-05 [S]
+#+end_example
+
+
+Copyright © 2026 Artyom V. Poptsov
+
+Verbatim copying and redistribution of this entire page are permitted provided
+this notice is preserved.

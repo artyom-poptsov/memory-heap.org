@@ -12,6 +12,7 @@
 - [[./poetry.html][poetry]]
 - [[./photos.html][photos]]
 - [[./cv.html][cv]]
+- [[./gpg.html][gpg]]
 - [[./about.html][about]]
 
 contacts:

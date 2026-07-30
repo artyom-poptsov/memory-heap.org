@@ -28,6 +28,12 @@
          :publishing-directory ,%output-dir
          :section-numbers      nil
          :table-of-contents    nil)
+        ("memory-heap-gpg"
+         :base-directory       "."
+         :base-extension       "txt\\|asc"
+         :recursive            t
+         :publishing-directory ,%output-dir
+         :publishing-function  org-publish-attachment)
         ("memory-heap-poetry"
          :base-directory       "./poetry/"
          :base-extension       "org\\|ogg"
@@ -203,6 +209,7 @@
   (unless (file-exists-p %poetry-dir)
     (make-directory %poetry-dir))
   (org-publish-project "memory-heap-poetry")
+  (org-publish-project "memory-heap-gpg")
 
   (org-publish-project "memory-heap-photos")
   (org-publish-project "memory-heap-photo-albums")
